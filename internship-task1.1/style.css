@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef7f1;
+  margin: 0;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Main container */
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Heading */
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Cards */
+
+.card {
+  background-color: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+
+button {
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #3498db;
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Button hover effect */
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Workout button */
+
+#workoutButton {
+  background-color: #e74c3c;
+}
+
+/* Text input */
+
+input {
+  display: block;
+
+  width: 80%;
+
+  margin: 10px auto;
+
+  padding: 12px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+}
+
+/* Exercise dropdown */
+
+select {
+  width: 85%;
+
+  margin: 10px auto;
+
+  padding: 12px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  background-color: white;
+}
+
+/* Calculator result */
+
+#calorieResult {
+  font-size: 18px;
+
+  font-weight: bold;
+
+  margin-top: 20px;
+}
+
+/* Exercise list */
+
+.exercise-list ul {
+  list-style: none;
+
+  padding: 0;
+}
+
+.exercise-list li {
+  background-color: #f5f5f5;
+
+  margin: 8px;
+
+  padding: 10px;
+
+  border-radius: 8px;
+}

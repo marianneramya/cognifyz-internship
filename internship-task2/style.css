@@ -1,0 +1,69 @@
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+
+h1 {
+  font-weight: bold;
+}
+
+/* Card */
+
+.exercise-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+}
+
+/* Card hover */
+
+.exercise-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+
+.exercise-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Card title */
+
+.card-title {
+  font-weight: bold;
+}
+
+/* Card text */
+
+.card-text {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Button */
+
+.btn {
+  border-radius: 20px;
+  padding: 8px 20px;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .exercise-card img {
+    height: 200px;
+  }
+}

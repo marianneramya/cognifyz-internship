@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Daily Exercise Tracker</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>💪 Daily Exercise Tracker</h1>
+
+      <p class="subtitle">Track your workout and stay active!</p>
+
+      <!-- 1. Workout Status -->
+
+      <div class="card">
+        <h2>🏃 Workout Status</h2>
+
+        <p>Have you completed your workout today?</p>
+
+        <button id="workoutButton" onclick="changeWorkoutStatus()">
+          Workout Not Done
+        </button>
+      </div>
+
+      <!-- 2. Time Based Greeting -->
+
+      <div class="card">
+        <h2>☀️ Daily Motivation</h2>
+
+        <p>Check your greeting based on the current time.</p>
+
+        <button onclick="showGreeting()">Get My Greeting</button>
+      </div>
+
+      <!-- 3. Exercise Calculator -->
+
+      <div class="card">
+        <h2>🔥 Exercise Calculator</h2>
+
+        <p>Choose your exercise and enter how long you exercised.</p>
+
+        <!-- Exercise selection -->
+
+        <select id="exercise">
+          <option value="4">Walking</option>
+
+          <option value="8">Jogging</option>
+
+          <option value="10">Skipping</option>
+
+          <option value="7">Cycling</option>
+        </select>
+
+        <!-- Exercise duration -->
+
+        <input type="number" id="duration" placeholder="Duration in minutes" />
+
+        <!-- Calculate button -->
+
+        <button onclick="calculateCalories()">Calculate</button>
+
+        <!-- Result -->
+
+        <p id="calorieResult">Your result will appear here</p>
+      </div>
+
+      <!-- 4. Exercise Ideas -->
+
+      <div class="card exercise-list">
+        <h2>🏋️ Exercise Ideas</h2>
+
+        <ul>
+          <li>🚶 Walking</li>
+
+          <li>🏃 Jogging</li>
+
+          <li>🪢 Skipping</li>
+
+          <li>🧘 Stretching</li>
+
+          <li>💪 Push-ups</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Connect JavaScript -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
